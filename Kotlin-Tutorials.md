@@ -9,7 +9,7 @@ Topics
 * [Set up IDE for Kotlin development](http://www.tutorialkart.com/kotlin/setup-of-kotlin-java-project-in-intellij-idea/) - IntelliJ IDEA is the best IDE to start developing Kotlin Applications.
 * HelloWorld [Basic Kotlin Program](http://www.tutorialkart.com/kotlin/basic-kotlin-program-example/) - A basic program to get you started with Kotlin.
 * [main function](http://www.tutorialkart.com/kotlin/main-function-in-kotlin/) in Kotlin - main function is the entry point to any Kotlin application. It can receive arguments.
-* [Classes & Constructors](http://www.tutorialkart.com/kotlin/classes-and-constructors-in-kotlin/) - Primary Constructor, Secondary Constructor, init block - Kotlin supports both procedural and object oriented programming. Kotlin provides classes and constructors.
+* [Classes & Constructors](http://www.tutorialkart.com/kotlin/classes-and-constructors-in-kotlin/) - Kotlin Class, Kotlin Constructor, Kotlin Primary Constructor, Kotlin Secondary Constructor, Kotlin init block - Kotlin supports both procedural and object oriented programming. Kotlin provides classes and constructors.
 * [Data Classes](http://www.tutorialkart.com/kotlin/data-class-in-kotlin/) - Classes intended only to store data. Kotlin makes the code concise for by implementing getters, setters, equals(), toString() implicitly.
 * [Loops](http://www.tutorialkart.com/kotlin/loops-in-kotlin-with-examples/) - In Kotlin we can use loop statements like for, while, do-while like in other most programming languages.
 * [when expression](http://www.tutorialkart.com/kotlin/when-expression-in-kotlin/) - When expression in kotlin is an alternate to switch-case, but the variable if declared Any type, can handle any data type. The code looks concise, clear and pretty.
